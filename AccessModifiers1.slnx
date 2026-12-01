@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/AccessModifiers1/">
+    <Project Path="AccessModifiers1/DemoLibrary/DemoLibrary.csproj" />
+  </Folder>
+  <Folder Name="/AccessModifiers1/DemoLibrary/" />
+  <Project Path="AccessModifiers1/AccessModifiers1.csproj" />
+</Solution>

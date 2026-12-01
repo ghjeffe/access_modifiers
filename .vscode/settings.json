@@ -1,0 +1,8 @@
+{
+  "dotnet.defaultSolution": "AccessModifiers1.slnx",
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+  "csharp.formattingOptions.tabSize": 4,
+  "csharp.formattingOptions.indentSize": 4
+}
